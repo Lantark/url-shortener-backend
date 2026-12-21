@@ -1,0 +1,9 @@
+# Only send application source and Linux dependencies to the builder.
+**
+!Dockerfile
+!requirements-docker.txt
+!app/
+!app/**/*.py
+!app/*.py
+!app/routers/
+!app/routers/*.py
