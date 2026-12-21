@@ -1,0 +1,5 @@
+# Use the same runtime versions as the Linux container.
+-r requirements-docker.txt
+httpx==0.29.0
+pytest==9.2.0
+pytest-cov==7.1.0
