@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>URL Shortener API · Документация</title>
+  <link rel="icon" href="./assets/link.svg">
+  <link rel="stylesheet" href="./assets/swagger-ui/swagger-ui.css">
+  <link rel="stylesheet" href="./assets/docs.css">
+  <script defer src="./assets/swagger-ui/swagger-ui-bundle.js"></script>
+  <script defer src="./assets/docs.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell top">
+      <div class="brand"><img alt="" width="34" height="34" src="./assets/link.svg">URL Shortener</div>
+      <a class="download" href="./openapi.json" download="openapi.json">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+        OpenAPI JSON
+      </a>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="heading"><h1>Документация API</h1><span id="version" hidden></span></div>
+    <p class="lead">Создавайте короткие ссылки, проверяйте переходы и удаляйте записи через Swagger UI.</p>
+    <section class="connection" aria-label="Настройки соединения">
+      <form id="connect">
+        <label for="address">Адрес сервера</label>
+        <div class="inputs">
+          <input id="address" type="text" required spellcheck="false" autocomplete="off" value="http://127.0.0.1:8001" aria-describedby="help">
+          <button id="apply" type="submit" disabled>Применить и проверить</button>
+        </div>
+      </form>
+      <div id="help">
+        <span id="status" role="status">Загрузка спецификации…</span>
+        <a id="local" href="http://127.0.0.1:8001/docs" target="_blank" rel="noopener noreferrer">Открыть /docs <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+      </div>
+    </section>
+    <noscript>Для просмотра Swagger UI включите JavaScript в браузере.</noscript>
+    <div id="swagger-ui"></div>
+  </main>
+  <footer class="shell">Swagger UI 5.36.0 · <a href="./assets/swagger-ui/LICENSE">Лицензия</a></footer>
+</body>
+</html>
